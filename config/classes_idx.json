@@ -1,0 +1,6 @@
+{
+    "image_classification": {"CT": "0", "MRI": "1", "ultrasound": "2", "xray": "3"},
+    "ultrasound_image_classification": {"breast": "0", "liver": "1", "thyroid": "2"},
+    "mri_image_classification": {"breast": "0", "liver": "1"},
+    "liver_mri_classification": {"Angiosarcoma": "0", "Cholangiocarcinoma": "1", "Healthy": "2", "Hemangioma": "3", "Hepatocellular_Carcinoma": 4}
+}
