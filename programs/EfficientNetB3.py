@@ -189,25 +189,3 @@ class Evaluate:
                 (self.idx_to_class[str(topk_pred_idx[0][i].item())], topk_prob[0][i].item())
                 for i in range(k)
             ]
-      
-
-# if __name__ == "__main__":
-#     print("1. Train\n2. Fine Tune\n3. Predict\n4. Cancer Detection")
-#     choice = int(input("Enter your choice: "))
-#     if choice == 1:
-#         trainer = Trainer(num_classes=135,dropout=0.3)
-#         trainer.train(checkpoint=False)
-#     elif choice == 2:
-#         finetune = FineTune(135, 0.4, 4)
-#         finetune.finetune(15,10,"classifier")
-#     elif choice == 4:
-#         image_path = input("Enter image path: ")
-#         finetune = CancerEvaluate(1, r"Final-Models\breast_mri_detect.pth")
-#         label, prob = finetune.predict(image_path)
-#         print(label, prob)
-#     else:
-#         image_path = input("Enter image path: ")
-#         eval = Evaluate("liver_mri_classification", 2, r'liver_mri_detect.pth')
-#         output = eval.predict(image_path)
-#         for label, confidence in output:
-#             print(f"Output: {label}  |  Confidence: {confidence*100:.4f}%")
